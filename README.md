@@ -1,3 +1,5 @@
+**English** | [Português](README.pt-BR.md) | [Español](README.es.md)
+
 # About Me
 
 I have been involved in Information Technology from an early age, developing a broad, hands-on background covering everything from legacy hardware and software to modern infrastructure. I enjoy understanding systems at a deeper level, investigating poorly documented problems, exploring unconventional use cases and finding practical solutions to complex technical challenges.
@@ -27,7 +29,7 @@ I have been involved in Information Technology from an early age, developing a b
 
 ## Experience
 
-Practical experience across home and business environments, including workstations, servers, networks, customized operating systems and a personal homelab of course.
+Practical experience across home and business environments, including workstations, servers, networks, customized operating systems and, of course, a personal homelab.
 
 - **Support & Consulting:** Multi-level technical support, hardware procurement consulting and user training.
 - **Web & Documentation:** Website maintenance, landing page development, and writing, translating and reviewing technical documentation.
