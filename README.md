@@ -37,6 +37,12 @@ Practical experience across home and business environments, including workstatio
 
 Computational efficiency, interoperability, preservation of legacy hardware and software, open-source technologies and cost-benefit analysis. Always looking for ways to get the most out of available resources without compromising stability, reliability or longevity.
 
+## Languages
+
+- 🇧🇷 **Portuguese (Brazil):** Native
+- 🇬🇧 **English:** Fluent
+- 🇪🇸 **Spanish:** Beginner
+
 ---
 
 *Understand, investigate, optimize and find solutions where conventional approaches fall short.*
