@@ -5,34 +5,29 @@ I have been involved in Information Technology from an early age, developing a b
 ## Areas of Knowledge
 
 ### Systems & Infrastructure
-
 - **Operating Systems:** Linux, FreeBSD and Windows; administration, customization, maintenance and performance optimization.
 - **Networking:** Network architecture and services, VLANs and segmentation, routing and firewalls (MikroTik, OpenWrt, Packet Filter).
 - **Automation:** Bash scripting, task automation, process management and service/daemon administration.
-- **Software & Interoperability:** Software deployment, configuration, compatibility, troubleshooting and implementing open-source solutions.
+- **Software & Interoperability:** Software deployment, configuration, compatibility, troubleshooting and open-source solutions.
 
 ### Virtualization & Containers
-
-- **Virtualization:** Virtualization architecture, hypervisor deployment and administration, virtual machines and hardware resource allocation.
-- **Platforms & Technologies:** KVM, Proxmox and bhyve.
+- **Virtualization:** Architecture, hypervisor deployment and administration, virtual machines and resource allocation (KVM/Proxmox, bhyve).
 - **Containers:** Containerized environments, deployment, configuration and resource management.
 
 ### Hardware & Data
-
 - **Hardware:** Assembly, diagnostics, maintenance, firmware configuration, performance analysis and upgrade planning.
-- **Storage & Recovery:** Filesystems (including ZFS and Btrfs), RAID, drive diagnostics, partition management and data recovery.
+- **Storage & Recovery:** Filesystems (including ZFS and Btrfs), RAID (software/hardware), drive diagnostics, partition management and data recovery.
 
 ### Information Security
+- System hardening, account and credential security, threat analysis, risk assessment and mitigation.
 
-- **Security:** System hardening, account and credential security, threat analysis, risk assessment and mitigation.
-
-### Multimedia
-
-- **Audio & Video:** Media container formats, codecs, compression, conversion, encoding and audio/video optimization.
+### Multimedia & Video Surveillance
+- **Audio & Video:** Media container formats, codecs, compression, conversion and quality optimization.
+- **IP Surveillance:** IP camera and NVR setup and administration, recording configuration, image quality, storage and footage retention, and remote monitoring.
 
 ## Experience
 
-Practical experience across home and business environments, including workstations, servers, networks, customized operating systems and a personal homelab.
+Practical experience across home and business environments, including workstations, servers, networks, customized operating systems and a personal homelab of course.
 
 - **Support & Consulting:** Multi-level technical support, hardware procurement consulting and user training.
 - **Web & Documentation:** Website maintenance, landing page development, and writing, translating and reviewing technical documentation.
